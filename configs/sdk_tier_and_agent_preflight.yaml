@@ -1,0 +1,21 @@
+# sdk_tier_and_agent_preflight.yaml - minimum procurement and agent pre-flight baseline
+# before connecting Codex / Claude Code / MCP-style agents (for example unitree_robotskills)
+# to physical Unitree robots.
+procurement_sdk_check:
+  require_edu_or_industrial_sdk: true     # block closed G1 Standard / R1 AIR / Go2 consumer SKUs for low-level dev
+  verify_lowcmd_lowstate_dds: true        # confirm LowCmd/LowState and CycloneDDS 0.10.2 access in writing
+  g1_d_or_r1_7a_urdf_pinned: true         # pin the latest r1-7a_sdk left-arm URDF revision
+
+onboard_compute_and_power:
+  jetson_orin_vram_budget_mb: 530         # reference onboard perception VRAM budget used in GUMA Robots Studio
+  account_for_dex3_and_lidar_draw: true   # derate continuous runtime for cameras, LiDAR, and hands
+
+network_and_runtime_isolation:
+  pin_cyclonedds_nic: true                # dedicated NIC for multi-unit DDS traffic isolation
+  enforce_explicit_channel_close: true    # explicit Close() on shutdown (unitree_sdk2_python#197)
+  ecid_binding_and_direct_tls: true       # chip-level ECID binding + clone hygiene + Direct TLS
+
+stage_and_field_failsafe:
+  mujoco_sonic_sim_prescreen: true        # screen custom motions in simulation first
+  auto_damping_tilt_deg: 60.0             # torso tilt >= 60 deg for 0.30 s -> auto-damping + damping lock
+  independent_physical_estop: true        # e-stop independent of the upper-level agent process

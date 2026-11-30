@@ -1,2 +1,50 @@
-# unitree-dev-onboarding-notes
-Field notes, checklists and copy-paste configs for bringing up genuine Unitree robots (G1, H2, R1, B2, As2): ROS 2, CycloneDDS, SDK2 access, sim-to-real gates.
+# Unitree Dev Onboarding Notes
+
+This repository supports teams bringing up **genuine Unitree hardware** with 3 engineering checklists and 6 copy-paste configs and scripts, directly usable under MIT and CC BY 4.0. It covers the G1 family, R1, H2 / H2-X, B2, As2, and Dex3-1 / Dex5-1 for labs, showrooms, and pilots. Everything here is Unitree-only and is written by the engineering team at **GUMA Robotics (Shanghai)**, who build **GUMA Robots Studio**, **GUMA Motion Studio**, and **GUMA Embodied Brain** on top of Unitree robots.
+
+![Official Unitree G1 EDU hardware platform](https://www.lllrobots.com/assets/unitree_official/g1-edu/card.jpg)
+
+![Official Unitree H2 full-size humanoid](https://www.lllrobots.com/assets/unitree_official/h2/card.jpg)
+
+![Official Unitree G1-D wheeled dual-arm platform](https://www.lllrobots.com/assets/unitree_official/g1-d/card.png)
+
+## What is inside
+
+| Page | What it answers | Open |
+| --- | --- | --- |
+| Unitree G1 variant selection and SDK2 access checklist | Which G1 trim (Standard, EDU, G1+, G1-D, G1-Comp) to buy for development, and what to put in writing before the purchase order | [docs/01](docs/01-unitree-g1-variant-selection-sdk2-access-checklist.md) |
+| ROS 2 and CycloneDDS low-level troubleshooting checklist | Empty `ros2 topic echo`, Python exit segfaults, R1 ankle `rt/lowcmd` mapping, Dex5-1 / H2-X model sync, As2 EDU permissions | [docs/02](docs/02-ros2-cyclonedds-low-level-troubleshooting-checklist.md) |
+| Sim-to-real safety gates checklist | Four gates between a generated or trained policy and a physical G1 / H2 / H2-X (static audit, domain-randomized simulation, damping and E-stop, platform scope) | [docs/03](docs/03-sim2real-safety-gates-checklist.md) |
+
+## Copy-paste assets
+
+| File | Purpose |
+| --- | --- |
+| [`configs/cyclonedds_unitree.xml`](configs/cyclonedds_unitree.xml) | Pin CycloneDDS 0.10.2 to the robot-facing NIC |
+| [`scripts/safe_channel_guard.py`](scripts/safe_channel_guard.py) | Explicit `Close()` pattern that avoids Python GC teardown segfaults (`unitree_sdk2_python#197`) |
+| [`scripts/preflight_check.sh`](scripts/preflight_check.sh) | Host identity, DDS environment, and memory checks before starting any agent or motion player |
+| [`configs/motion_safety_gate.yaml`](configs/motion_safety_gate.yaml) | Minimum static and simulation gate for custom whole-body motions on G1 |
+| [`configs/h2_h2x_mjlab_sim2real_gate.yaml`](configs/h2_h2x_mjlab_sim2real_gate.yaml) | Minimum gate for full-size H2 / H2-X policy bring-up |
+| [`configs/sdk_tier_and_agent_preflight.yaml`](configs/sdk_tier_and_agent_preflight.yaml) | Procurement and agent pre-flight baseline for RobotSkills / MCP-style agents |
+
+## Honest scope
+
+- Specifications quoted here come from Unitree's public pages. Final options, firmware, and delivery are confirmed per order.
+- The 140,946-clip motion pool in GUMA Motion Studio is a **simulation-screened** asset pool (MuJoCo plus SONIC v1.1). It is not 140,946 individually real-robot-tested clips, and every sequence still needs physical rehearsal on the target floor.
+- Dual-arm autonomous box carrying, autonomous item exploration, and visual-language navigation are research and proof-of-concept work, not production guarantees.
+- Unitree Go2 and Go2-W run Unitree's closed factory WebRTC stack and are outside remote SSH fleet automation.
+- Physical safety is never replaced by software: use a load-rated gantry or harness, a hardware e-stop within reach, and a clear perimeter during bring-up.
+
+## Try it and talk to an engineer
+
+- Interactive 3D system demo: <https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=repo_readme&utm_campaign=unitree_dev_onboarding_notes>
+- Full English engineering guides: <https://www.lllrobots.com/en/insights/?utm_source=github&utm_medium=repo_readme&utm_campaign=unitree_dev_onboarding_notes>
+- GUMA Robotics Shanghai Showroom: <https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=repo_readme&utm_campaign=unitree_dev_onboarding_notes>
+- Get an itemized quote or ask a question: <https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=repo_readme&utm_campaign=unitree_dev_onboarding_notes>
+- WhatsApp Business: [+86 199 0379 9558](https://wa.me/8619903799558)
+
+## License
+
+Documentation is licensed under **CC BY 4.0** (see [`LICENSE-DOCS.md`](LICENSE-DOCS.md)). Code, scripts, and config snippets are licensed under the **MIT License** (see [`LICENSE`](LICENSE)). This repository contains no credentials, internal hostnames, or customer data.
+
+Contributions and corrections are welcome through issues and pull requests.

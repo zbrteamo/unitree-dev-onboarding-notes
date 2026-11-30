@@ -1,0 +1,21 @@
+# h2_h2x_mjlab_sim2real_gate.yaml - minimum full-size humanoid sim-to-real gate for
+# Unitree H2 / H2-X policies trained with unitree_rl_mjlab (MuJoCo / Isaac Lab).
+robot_model: "unitree_h2_or_h2x"
+
+mjlab_model_alignment:
+  repo: "unitreerobotics/unitree_rl_mjlab >= f954f6e2"
+  verify_urdf_mjcf_joint_order: true
+  verify_deploy_yaml_action_scale: true
+  ankle_hip_torque_headroom_ratio: 0.75
+
+sim_domain_randomization:
+  engine: "Isaac Lab + MuJoCo / SONIC v1.1"
+  friction_range: [0.45, 1.15]
+  actuator_delay_ms: [0, 15]
+  payload_mass_perturbation_pct: 10
+
+lab_hardware_safety:
+  overhead_gantry_harness_required: true
+  independent_hardware_estop: true
+  auto_damping_and_lock_verified: true
+  incident_log_fsync: true

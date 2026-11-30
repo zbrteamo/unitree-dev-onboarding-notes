@@ -1,0 +1,23 @@
+# motion_safety_gate.yaml - minimum static + physics pre-screening baseline before running
+# a custom whole-body motion on a physical Unitree G1.
+robot_profile: "unitree_g1_29dof"
+
+yaml_alignment_check:
+  verify_joint_order_against_firmware: true
+  waist_action_scale_max: 0.25          # blocks deploy.yaml waist instability (unitree_rl_mjlab#32)
+  ankle_torque_headroom_ratio: 0.75     # keeps 25% transient ankle margin (unitree_rl_mjlab#68)
+
+sim_prescreen:
+  engine: "mujoco + sonic_v1.1"
+  parallel_workers: 8
+  domain_randomization:
+    friction_range: [0.45, 1.15]
+    actuator_delay_ms: [0, 15]
+  reject_on_self_collision: true
+
+hardware_failsafe:
+  auto_damping_tilt_deg: 60.0
+  auto_damping_duration_sec: 0.30
+  damping_lock_enabled: true
+  independent_estop_channel: true
+  incident_log_fsync: true
