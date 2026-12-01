@@ -37,6 +37,8 @@ This repository supports teams bringing up **genuine Unitree hardware** with 3 e
 
 ## Try it and talk to an engineer
 
+- Companion Go2 EDU ROS 2 starter (AIR/PRO/EDU matrix + read-only topic probes + CycloneDDS troubleshooting): <https://github.com/zbrteamo/unitree-go2-edu-ros2-starter>
+
 - Companion G1 ROS 2 & Isaac Lab quickstart (Docker bridge + runnable audit scripts): <https://github.com/zbrteamo/unitree-g1-ros2-isaaclab-quickstart>
 
 - Interactive 3D system demo: <https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=repo_readme&utm_campaign=unitree_dev_onboarding_notes>
