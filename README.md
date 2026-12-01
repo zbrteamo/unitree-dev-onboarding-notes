@@ -8,6 +8,15 @@ This repository supports teams bringing up **genuine Unitree hardware** with 3 e
 
 ![Official Unitree G1-D wheeled dual-arm platform](https://www.lllrobots.com/assets/unitree_official/g1-d/card.png)
 
+
+## Architecture & Hardware Reference Diagrams
+
+![Unitree G1 SDK2 & Trim Selection Matrix](assets/diagram_01_g1_sdk2_matrix.webp)
+
+![Unitree Robotic Arms Matrix (R1-7a / Z1 / D2 & Dexterous Hands)](assets/diagram_03_unitree_arms_matrix.webp)
+
+![GUMA Robotics Global Hardware & 1-on-1 Coaching Flow](assets/diagram_02_guma_global_coaching_flow.webp)
+
 ## What is inside
 
 | Page | What it answers | Open |
