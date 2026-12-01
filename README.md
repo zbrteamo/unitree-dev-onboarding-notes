@@ -46,6 +46,8 @@ This repository supports teams bringing up **genuine Unitree hardware** with 3 e
 
 ## Try it and talk to an engineer
 
+- Companion R1-7a SDK & hand-eye calibration toolkit (UniCalib v0.2.1 + fail-closed auditor + unit tests): <https://github.com/zbrteamo/unitree-r1-7a-hand-eye-calibration>
+
 - Companion Go2 EDU ROS 2 starter (AIR/PRO/EDU matrix + read-only topic probes + CycloneDDS troubleshooting): <https://github.com/zbrteamo/unitree-go2-edu-ros2-starter>
 
 - Companion G1 ROS 2 & Isaac Lab quickstart (Docker bridge + runnable audit scripts): <https://github.com/zbrteamo/unitree-g1-ros2-isaaclab-quickstart>
