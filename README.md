@@ -51,6 +51,7 @@ This repository supports teams bringing up **genuine Unitree hardware** with 3 e
 - Companion G1 ROS 2 & Isaac Lab quickstart (Docker bridge + runnable audit scripts): <https://github.com/zbrteamo/unitree-g1-ros2-isaaclab-quickstart>
 
 - Interactive 3D system demo: <https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=repo_readme&utm_campaign=unitree_dev_onboarding_notes>
+- Unitree R1-7a 7-DoF arm SDK & buying guide (vs. Z1 / D2): <https://www.lllrobots.com/en/insights/unitree-r1-7a-arm-sdk2-buying-guide.html?utm_source=github&utm_medium=repo_readme&utm_campaign=unitree_dev_onboarding_notes>
 - Full English engineering guides: <https://www.lllrobots.com/en/insights/?utm_source=github&utm_medium=repo_readme&utm_campaign=unitree_dev_onboarding_notes>
 - GUMA Robotics Shanghai Showroom: <https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=repo_readme&utm_campaign=unitree_dev_onboarding_notes>
 - Get an itemized quote or ask a question: <https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=repo_readme&utm_campaign=unitree_dev_onboarding_notes>
