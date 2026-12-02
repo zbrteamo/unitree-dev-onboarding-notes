@@ -8,7 +8,6 @@ This repository supports teams bringing up **genuine Unitree hardware** with 3 e
 
 ![Official Unitree G1-D wheeled dual-arm platform](https://www.lllrobots.com/assets/unitree_official/g1-d/card.png)
 
-
 ## Architecture & Hardware Reference Diagrams
 
 ![Unitree G1 SDK2 & Trim Selection Matrix](assets/diagram_01_g1_sdk2_matrix.webp)
@@ -39,9 +38,13 @@ This repository supports teams bringing up **genuine Unitree hardware** with 3 e
 ## Honest scope
 
 - Specifications quoted here come from Unitree's public pages. Final options, firmware, and delivery are confirmed per order.
+
 - The 140,946-clip motion pool in GUMA Motion Studio is a **simulation-screened** asset pool (MuJoCo plus SONIC v1.1). It is not 140,946 individually real-robot-tested clips, and every sequence still needs physical rehearsal on the target floor.
+
 - Dual-arm autonomous box carrying, autonomous item exploration, and visual-language navigation are research and proof-of-concept work, not production guarantees.
+
 - Unitree Go2 and Go2-W run Unitree's closed factory WebRTC stack and are outside remote SSH fleet automation.
+
 - Physical safety is never replaced by software: use a load-rated gantry or harness, a hardware e-stop within reach, and a clear perimeter during bring-up.
 
 ## Try it and talk to an engineer
@@ -55,14 +58,27 @@ This repository supports teams bringing up **genuine Unitree hardware** with 3 e
 - Companion G1 ROS 2 & Isaac Lab quickstart (Docker bridge + runnable audit scripts): <https://github.com/zbrteamo/unitree-g1-ros2-isaaclab-quickstart>
 
 - Interactive 3D system demo: <https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=repo_readme&utm_campaign=unitree_dev_onboarding_notes>
+
 - Unitree R1-7a 7-DoF arm SDK & buying guide (vs. Z1 / D2): <https://www.lllrobots.com/en/insights/unitree-r1-7a-arm-sdk2-buying-guide.html?utm_source=github&utm_medium=repo_readme&utm_campaign=unitree_dev_onboarding_notes>
+
 - Unitree G1 vs. G1+ vs. G1-EDU vs. G1-Comp buying guide: <https://www.lllrobots.com/en/insights/unitree-g1-plus-edu-comp-buying-guide.html?utm_source=github&utm_medium=repo_readme&utm_campaign=unitree_dev_onboarding_notes>
+
+- Unitree R1 vs. G1 developer buying guide: <https://www.lllrobots.com/en/insights/unitree-r1-vs-g1-developer-buying-guide.html?utm_source=github&utm_medium=repo_readme&utm_campaign=unitree_dev_onboarding_notes>
+
+- Unitree global export, DDP shipping & warranty guide: <https://www.lllrobots.com/en/insights/unitree-global-export-ddp-warranty-guide.html?utm_source=github&utm_medium=repo_readme&utm_campaign=unitree_dev_onboarding_notes>
+
 - Unitree H2 & H2-X full-size research delivery & SDK2 guide: <https://www.lllrobots.com/en/insights/unitree-h2-h2x-sdk2-research-delivery.html?utm_source=github&utm_medium=repo_readme&utm_campaign=unitree_dev_onboarding_notes>
+
 - Unitree G1 showroom & retail deployment guide: <https://www.lllrobots.com/en/insights/unitree-g1-showroom-retail-deployment.html?utm_source=github&utm_medium=repo_readme&utm_campaign=unitree_dev_onboarding_notes>
+
 - Unitree RobotSkills & SDK tier guide (2026-12-01 `skills/` refactor & `r17a_bathroom_tidy` R1-7a demo): <https://www.lllrobots.com/en/insights/unitree-robotskills-sdk-tier-agent-deployment-guide.html?utm_source=github&utm_medium=repo_readme&utm_campaign=unitree_dev_onboarding_notes>
+
 - Full English engineering guides: <https://www.lllrobots.com/en/insights/?utm_source=github&utm_medium=repo_readme&utm_campaign=unitree_dev_onboarding_notes>
+
 - GUMA Robotics Shanghai Showroom: <https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=repo_readme&utm_campaign=unitree_dev_onboarding_notes>
+
 - Get an itemized quote or ask a question: <https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=repo_readme&utm_campaign=unitree_dev_onboarding_notes>
+
 - WhatsApp Business: [+86 199 0379 9558](https://wa.me/8619903799558)
 
 ## License
