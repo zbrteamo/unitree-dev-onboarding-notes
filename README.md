@@ -10,13 +10,15 @@ This repository supports teams bringing up **genuine Unitree hardware** with 3 e
 
 
 <!-- TOP_SANDBOX_3D_CTA:START -->
-## Interactive 3D Sandbox & 1080P Real-Robot Demos
+## Interactive 3D Sandbox, Featured Engineering Guides & 1080P Demos
+
+- **Industrial Quadruped Buyer Guide (As2 vs. B2 vs. Go2 EDU)**: [Read the 2026 Unitree As2 vs. B2 vs. Go2 Selection Guide](https://www.lllrobots.com/en/insights/unitree-as2-vs-b2-vs-go2-industrial-quadruped-buyer-guide.html?utm_source=github&utm_medium=readme&utm_campaign=unitree-dev-onboarding-notes) — side-by-side payload, IP rating, SDK2 tier, and TCO comparison for complete Unitree quadruped platforms.
+
+- **Day-0 Isaac Lab 3.0 & MCP Server Guide (R1 / H2 / As2)**: [Read the Unitree R1, H2 & As2 Isaac Lab 3.0 + MCP Guide](https://www.lllrobots.com/en/insights/unitree-r1-h2-as2-isaac-lab-3-0-mcp-server-guide.html?utm_source=github&utm_medium=readme&utm_campaign=unitree-dev-onboarding-notes) — verified `unitree_rl_lab` PR `#156` ONNX dimensions, `deploy.yaml` contracts, and `unitree_sim_isaaclab` MCP handshake.
 
 - **Zero-Login 25,645-Point Real-Robot 3D Virtual Sandbox**: [Launch GUMA Robots Studio 3D Sandbox](https://www.lllrobots.com/studio-demo/?lang=en&utm_source=github&utm_medium=readme_top&utm_campaign=unitree-dev-onboarding-notes) — test multi-robot LiDAR point-cloud scenes, navigation paths, and fleet workflows directly in your browser with zero account signup.
 
-- **1080P Real-Robot Autonomous Footage**: [Watch GUMA Robots Studio 1080P Demos](https://www.lllrobots.com/en/studio.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-dev-onboarding-notes) — real-hardware showroom navigation, autonomous box-carrying workflows, and deployment architecture.
-
-- **1080P Performance & Motion Console**: [Explore GUMA Motion Studio 1080P Demos](https://www.lllrobots.com/en/motion-studio.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-dev-onboarding-notes) — 7-mode motion playback and live choreography control for complete Unitree humanoid platforms.
+- **1080P Real-Robot Autonomous & Motion Demos**: [Watch GUMA Robots Studio 1080P Demos](https://www.lllrobots.com/en/studio.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-dev-onboarding-notes) · [Explore GUMA Motion Studio 1080P Demos](https://www.lllrobots.com/en/motion-studio.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-dev-onboarding-notes)
 <!-- TOP_SANDBOX_3D_CTA:END -->
 
 ## Architecture & Hardware Reference Diagrams
