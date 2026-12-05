@@ -12,6 +12,8 @@ This repository supports teams bringing up **genuine Unitree hardware** with 3 e
 <!-- TOP_SANDBOX_3D_CTA:START -->
 ## Interactive 3D Sandbox, Featured Engineering Guides & 1080P Demos
 
+- **Day-0 Wave-14 SuperMimic H2-X Guide + `v1.2.0` Offline Auditor**: [Read the Unitree H2-X SuperMimic & mjlab GenCoord Deploy Guide](https://www.lllrobots.com/en/insights/unitree-h2x-supermimic-mjlab-gencoord-deploy-guide.html?utm_source=github&utm_medium=readme&utm_campaign=unitree-dev-onboarding-notes) · [Run `unitree-isaaclab3-sim2real-migrator v1.2.0`](https://github.com/zbrteamo/unitree-isaaclab3-sim2real-migrator/releases/tag/v1.2.0) (`26/26` zero-dependency unit tests for `e37cf27829` `31-DOF` / `23 CTRL + 8 HELD` / `obs=1590` contracts).
+
 - **Industrial Quadruped Buyer Guide (As2 vs. B2 vs. Go2 EDU)**: [Read the 2026 Unitree As2 vs. B2 vs. Go2 Selection Guide](https://www.lllrobots.com/en/insights/unitree-as2-vs-b2-vs-go2-industrial-quadruped-buyer-guide.html?utm_source=github&utm_medium=readme&utm_campaign=unitree-dev-onboarding-notes) — side-by-side payload, IP rating, SDK2 tier, and TCO comparison for complete Unitree quadruped platforms.
 
 - **Day-0 Isaac Lab 3.0 & MCP Server Guide (R1 / H2 / As2)**: [Read the Unitree R1, H2 & As2 Isaac Lab 3.0 + MCP Guide](https://www.lllrobots.com/en/insights/unitree-r1-h2-as2-isaac-lab-3-0-mcp-server-guide.html?utm_source=github&utm_medium=readme&utm_campaign=unitree-dev-onboarding-notes) — verified `unitree_rl_lab` PR `#156` ONNX dimensions, `deploy.yaml` contracts, and `unitree_sim_isaaclab` MCP handshake.
