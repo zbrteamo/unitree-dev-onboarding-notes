@@ -2,6 +2,16 @@
 
 This repository supports teams bringing up **genuine Unitree hardware** with 3 engineering checklists and 6 copy-paste configs and scripts, directly usable under MIT and CC BY 4.0. It covers the G1 family, R1, H2 / H2-X, B2, As2, and Dex3-1 / Dex5-1 for labs, showrooms, and pilots. Everything here is Unitree-only and is written by the engineering team at **GUMA Robotics (Shanghai)**, who build **GUMA Robots Studio**, **GUMA Motion Studio**, and **GUMA Embodied Brain** on top of Unitree robots.
 
+<!-- GUMA_OFFICIAL_ECOSYSTEM_BANNER:START -->
+> **Official Ecosystem Hub — GUMA Robots Open-Source Matrix (`Apache-2.0`)**
+>
+> Looking for our full production open-source stack for **Unitree G1 / G1+ / G1 EDU, R1, H2 / H2-X, Go2 EDU, As2 & B2** whole robots (Quest 3 + SONIC whole-body teleop, 9-layer semantic SLAM mapping, motion retargeting, box-carrying benchmarks, and SDK2/ROS 2 tooling)?
+>
+> - **GitHub Organization (7+ Open-Source Toolkits)**: [github.com/guma-robots](https://github.com/guma-robots)
+> - **Open-Source Hub, 3D Sandbox & Engineering Guides**: [www.lllrobots.com/en/opensource-hub.html](https://www.lllrobots.com/en/opensource-hub.html?utm_source=github&utm_medium=readme_banner&utm_campaign=unitree-dev-onboarding-notes)
+> - **Commercial Fleet & Performance Consoles**: `GUMA Robots Studio` (autonomous navigation, mapping & RAG voice AI) and `GUMA Motion Studio` (multi-robot safety-gated choreography)
+<!-- GUMA_OFFICIAL_ECOSYSTEM_BANNER:END -->
+
 ![Official Unitree G1 EDU hardware platform](https://www.lllrobots.com/assets/unitree_official/g1-edu/card.jpg)
 
 ![Official Unitree H2 full-size humanoid](https://www.lllrobots.com/assets/unitree_official/h2/card.jpg)
