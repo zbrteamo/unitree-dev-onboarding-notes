@@ -3,13 +3,22 @@
 This repository supports teams bringing up **genuine Unitree hardware** with 3 engineering checklists and 6 copy-paste configs and scripts, directly usable under MIT and CC BY 4.0. It covers the G1 family, R1, H2 / H2-X, B2, As2, and Dex3-1 / Dex5-1 for labs, showrooms, and pilots. Everything here is Unitree-only and is written by the engineering team at **GUMA Robotics (Shanghai)**, who build **GUMA Robots Studio**, **GUMA Motion Studio**, and **GUMA Embodied Brain** on top of Unitree robots.
 
 <!-- GUMA_OFFICIAL_ECOSYSTEM_BANNER:START -->
-> **Official Ecosystem Hub — GUMA Robots Open-Source Matrix (`Apache-2.0`)**
->
-> Looking for our full production open-source stack for **Unitree G1 / G1+ / G1 EDU, R1, H2 / H2-X, Go2 EDU, As2 & B2** whole robots (Quest 3 + SONIC whole-body teleop, 9-layer semantic SLAM mapping, motion retargeting, box-carrying benchmarks, and SDK2/ROS 2 tooling)?
->
-> - **GitHub Organization (7+ Open-Source Toolkits)**: [github.com/guma-robots](https://github.com/guma-robots)
-> - **Open-Source Hub, 3D Sandbox & Engineering Guides**: [www.lllrobots.com/en/opensource-hub.html](https://www.lllrobots.com/en/opensource-hub.html?utm_source=github&utm_medium=readme_banner&utm_campaign=unitree-dev-onboarding-notes)
-> - **Commercial Fleet & Performance Consoles**: `GUMA Robots Studio` (autonomous navigation, mapping & RAG voice AI) and `GUMA Motion Studio` (multi-robot safety-gated choreography)
+<div align="center">
+  <a href="https://github.com/guma-robots/guma-unitree-devkit">
+    <img src="https://www.lllrobots.com/assets/github-media/hero_banner_guma_unitree.png" alt="GUMA Unitree Toolkit — Real Unitree G1, H2-X, As2-W &amp; B2-Ex Open-Source Stack" width="100%">
+  </a>
+  <p>
+    <strong>⭐ Upgrade to the All-in-One <a href="https://github.com/guma-robots/guma-unitree-devkit">GUMA Unitree Toolkit (<code>guma-unitree-devkit</code>)</a> — 8 Real-Robot Demo GIFs &amp; 1-Command CLI</strong><br>
+    Unitree G1 Stage Choreography · G1-Boxing Battle · Autonomous Box Carrying · Quest 3 + SONIC Teleop · 9-Layer Semantic SLAM · As2-W / B2-Ex Oilfield Patrol
+  </p>
+  <p>
+    <a href="https://github.com/guma-robots/guma-unitree-devkit"><strong>⭐ Star guma-unitree-devkit</strong></a> ·
+    <a href="https://github.com/guma-robots"><strong>GitHub Org (guma-robots)</strong></a> ·
+    <a href="https://www.lllrobots.com/en/opensource-hub.html?utm_source=github&utm_medium=readme_banner_v2&utm_campaign=unitree-dev-onboarding-notes"><strong>Open-Source Hub</strong></a> ·
+    <a href="https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=readme_banner_v2&utm_campaign=unitree-dev-onboarding-notes"><strong>Zero-Login 3D Sandbox</strong></a>
+  </p>
+  <sub>Production consoles for genuine Unitree whole robots: <strong>GUMA Robots Studio</strong> &amp; <strong>GUMA Motion Studio</strong></sub>
+</div>
 <!-- GUMA_OFFICIAL_ECOSYSTEM_BANNER:END -->
 
 ![Official Unitree G1 EDU hardware platform](https://www.lllrobots.com/assets/unitree_official/g1-edu/card.jpg)
