@@ -1,0 +1,12 @@
+<!-- cyclonedds_unitree.xml: pin the dedicated robot Ethernet NIC to prevent multicast loss.
+     Replace "enp3s0" with the interface that faces your Unitree robot (for example the 192.168.123.x link). -->
+<CycloneDDS xmlns="https://cdds.io/config">
+  <Domain id="any">
+    <General>
+      <Interfaces>
+        <NetworkInterface name="enp3s0" priority="default" multicast="default" />
+      </Interfaces>
+      <AllowMulticast>default</AllowMulticast>
+    </General>
+  </Domain>
+</CycloneDDS>
