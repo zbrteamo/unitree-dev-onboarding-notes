@@ -34,7 +34,7 @@ This repository supports teams bringing up **genuine Unitree hardware** with 3 e
       <td width="50%" align="center"><img src="https://www.lllrobots.com/assets/media/real_20261218_nav_avoidance_v05.webp" alt="Unitree real-time obstacle avoidance navigation 2026 clip"><br><sub><strong>Live Fleet &amp; 48-Pt Used Check</strong> · <a href="https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_r46&utm_campaign=unitree-dev-onboarding-notes">JiFuBao 48-Pt Audit</a></sub></td>
     </tr>
   </table>
-  <p><strong>30-Second Quickstart:</strong> <code>git clone https://github.com/zbrteamo/unitree-dev-onboarding-notes.git && cd unitree-dev-onboarding-notes && ls -la</code></p>
+  <p><strong>30-Second Quickstart:</strong> <code>git clone https://github.com/guma-robots/guma-unitree-devkit.git && cd guma-unitree-devkit && python3 -m unittest discover -s tests</code></p>
   <p><a href="https://www.lllrobots.com/daq-demo/?utm_source=github&utm_medium=readme_r46&utm_campaign=unitree-dev-onboarding-notes"><strong>Open DAQ Center (No Login)</strong></a> · <a href="https://www.lllrobots.com/motion-demo/?utm_source=github&utm_medium=readme_r46&utm_campaign=unitree-dev-onboarding-notes"><strong>Motion Studio Demo</strong></a> · <a href="https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_r46&utm_campaign=unitree-dev-onboarding-notes"><strong>GUMA Fleet Quote</strong></a> · <a href="https://robotandpet.com/en/?utm_source=github&utm_medium=readme_r46&utm_campaign=unitree-dev-onboarding-notes"><strong>JiFuBao Used Catalog</strong></a></p>
 </div>
 <!-- R46_2026_VISUAL_HERO:END -->
