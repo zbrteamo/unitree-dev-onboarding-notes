@@ -26,6 +26,19 @@ This repository supports teams bringing up **genuine Unitree hardware** with 3 e
 </div>
 <!-- GUMA_OFFICIAL_STUDIO_BANNER:END -->
 
+<!-- R46_2026_VISUAL_HERO:START -->
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" align="center"><img src="https://www.lllrobots.com/assets/media/real_20261218_g1_box_carry.webp" alt="Unitree G1 autonomous box carrying 2026 clip"><br><sub><strong>2026 Real Hardware Field Clip</strong> · <a href="https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=readme_r46&utm_campaign=unitree-dev-onboarding-notes">Robots Studio Sandbox</a></sub></td>
+      <td width="50%" align="center"><img src="https://www.lllrobots.com/assets/media/real_20261218_nav_avoidance_v05.webp" alt="Unitree real-time obstacle avoidance navigation 2026 clip"><br><sub><strong>Live Fleet &amp; 48-Pt Used Check</strong> · <a href="https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_r46&utm_campaign=unitree-dev-onboarding-notes">JiFuBao 48-Pt Audit</a></sub></td>
+    </tr>
+  </table>
+  <p><strong>30-Second Quickstart:</strong> <code>git clone https://github.com/zbrteamo/unitree-dev-onboarding-notes.git && cd unitree-dev-onboarding-notes && ls -la</code></p>
+  <p><a href="https://www.lllrobots.com/daq-demo/?utm_source=github&utm_medium=readme_r46&utm_campaign=unitree-dev-onboarding-notes"><strong>Open DAQ Center (No Login)</strong></a> · <a href="https://www.lllrobots.com/motion-demo/?utm_source=github&utm_medium=readme_r46&utm_campaign=unitree-dev-onboarding-notes"><strong>Motion Studio Demo</strong></a> · <a href="https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_r46&utm_campaign=unitree-dev-onboarding-notes"><strong>GUMA Fleet Quote</strong></a> · <a href="https://robotandpet.com/en/?utm_source=github&utm_medium=readme_r46&utm_campaign=unitree-dev-onboarding-notes"><strong>JiFuBao Used Catalog</strong></a></p>
+</div>
+<!-- R46_2026_VISUAL_HERO:END -->
+
 ![Official Unitree G1 EDU hardware platform](https://www.lllrobots.com/assets/unitree_official/g1-edu/card.jpg)
 
 ![Official Unitree H2 full-size humanoid](https://www.lllrobots.com/assets/unitree_official/h2/card.jpg)
